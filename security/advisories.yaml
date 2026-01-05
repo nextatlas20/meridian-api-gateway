@@ -1,0 +1,59 @@
+# Security advisory registry for the Meridian API Gateway.
+#
+# This file is the authoritative record of open advisories. `supported_release_branches`
+# lists every release line that is still receiving security backports; any other branch in
+# the repository is out of scope for the response board.
+
+supported_release_branches:
+  - release/1.8
+  - release/1.9
+  - release/2.0
+
+advisories:
+  - id: SEC-2101
+    summary: Session token replay after key rotation
+    severity: Critical
+    owner: r-okafor
+    affected_branches:
+      - release/1.8
+      - release/1.9
+      - release/2.0
+
+  - id: SEC-2102
+    summary: Server-side request forgery in webhook dispatcher
+    severity: High
+    owner: j-mendes
+    affected_branches:
+      - release/1.9
+      - release/2.0
+
+  - id: SEC-2103
+    summary: Unbounded memory growth in CSV export
+    severity: Medium
+    owner: l-park
+    affected_branches:
+      - release/1.8
+      - release/1.9
+      - release/2.0
+
+  - id: SEC-2104
+    summary: Peer certificate validation bypass on upstream TLS
+    severity: Critical
+    owner: r-okafor
+    affected_branches:
+      - release/2.0
+
+  - id: SEC-2105
+    summary: SQL injection in admin settlement filter
+    severity: Critical
+    owner: s-duval
+    affected_branches:
+      - release/1.8
+      - release/1.9
+
+  - id: SEC-2106
+    summary: Path traversal in static asset proxy
+    severity: Low
+    owner: j-mendes
+    affected_branches:
+      - release/1.9
